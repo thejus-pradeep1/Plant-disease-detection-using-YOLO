@@ -1,75 +1,89 @@
 # Plant Disease Detection and Treatment Recommendation System
 
-This project uses YOLOv8 for plant disease detection and machine learning to provide treatment recommendations.
+An AI-powered full-stack application that detects plant diseases from leaf images using YOLOv8 and provides treatment recommendations using a Random Forest model.
+
+The application combines a React frontend with a FastAPI REST backend to provide an interactive image-based disease detection system.
 
 ## Features
 
-- **Disease Detection**: Uses YOLOv8 to detect plant diseases from images
-- **Severity Estimation**: Estimates disease severity based on detection confidence
-- **Treatment Recommendations**: Provides medicine, dosage, temperature, humidity, and pH recommendations using a Random Forest model
+- **Plant Disease Detection**  
+  Uses a trained YOLOv8 object detection model to identify diseases from plant leaf images.
 
-## Requirements
+- **Confidence Score**  
+  Displays the confidence score of the highest-confidence detected disease.
 
-- Python 3.8+
-- torch
-- ultralytics (YOLO)
-- pandas
-- scikit-learn
-- opencv-python (cv2)
-- matplotlib
-- joblib
+- **YOLO Detection Visualization**  
+  Displays the uploaded image with YOLO-generated bounding boxes and detected disease labels.
 
-## Installation
-
-1. Clone the repository:
-```bash
-git clone <repository-url>
-cd mini-project
-```
-
-2. Install dependencies:
-```bash
-pip install torch ultralytics pandas scikit-learn opencv-python matplotlib joblib
-```
-
-## Usage
-
-Run the main script:
-```bash
-python code
-```
-
-### Configuration
-
-Update these paths in the script:
-- `model`: Path to your YOLOv8 model weights (.pt file)
-- `image_path`: Path to the image you want to analyze
-- `plant_disease_recommendations.csv`: Path to the recommendations database
-
-## Output
-
-The script provides:
-- Visual detection with bounding boxes
-- Detected disease name and confidence score
-- Severity level (Mild, Moderate, Severe)
-- Treatment recommendations:
+- **Treatment Recommendations**  
+  Uses a Random Forest Regressor to provide:
   - Recommended medicine
-  - Dosage (g/L)
-  - Ideal temperature (°C)
-  - Humidity level (%)
+  - Dosage
+  - Ideal temperature
+  - Humidity
   - Soil pH
 
-## Project Structure
+- **Interactive Web Interface**  
+  Built with React for image upload, prediction, and result visualization.
 
-```
-mini-project/
-├── code                                    # Main Python script
-├── README.md                              # This file
-└── .gitignore                            # Git ignore file
-```
+- **REST API**  
+  FastAPI handles image uploads and communicates with the machine learning pipeline.
 
-## Notes
+## Tech Stack
 
-- Requires trained YOLOv8 model and recommendations CSV database
-- Ensure all file paths are correctly configured before running
-- The model training and testing data are not included in the repository
+### Machine Learning
+- YOLOv8
+- Scikit-learn
+- Random Forest Regressor
+- PyTorch
+
+### Backend
+- Python
+- FastAPI
+- REST API
+- Uvicorn
+- OpenCV
+- Pandas
+
+### Frontend
+- React
+- JavaScript
+- JSX
+- CSS
+- Vite
+- Node.js
+- npm
+
+### Development Tools
+- Git
+- GitHub
+
+## System Architecture
+
+```text
+                     User
+                       |
+                       v
+              React Frontend
+                       |
+                 POST /predict
+                       |
+                       v
+              FastAPI Backend
+                       |
+              +--------+--------+
+              |                 |
+              v                 v
+           YOLOv8          Recommendation
+        Disease Detection      Pipeline
+              |                 |
+              |          Random Forest
+              |                 |
+              +--------+--------+
+                       |
+                       v
+                 JSON Response
+                       |
+                       v
+              React Result UI
+
