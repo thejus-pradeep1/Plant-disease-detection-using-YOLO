@@ -1,0 +1,40 @@
+.result-card {
+  margin-top: 35px;
+  padding: 25px;
+  background: #f7faf7;
+  border-radius: 18px;
+  text-align: left;
+  border: 1px solid #dce7de;
+}
+
+.result-card h2 {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #234b32;
+}
+
+.result-item {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding: 13px 0;
+  border-bottom: 1px solid #e1e9e3;
+}
+
+.result-item:last-child {
+  border-bottom: none;
+}
+
+.result-item span {
+  color: #718078;
+}
+
+.result-item strong {
+  color: #294d36;
+  text-align: right;
+}
+
+.error-message {
+  margin-top: 20px;
+  color: #b33a3a;
+}

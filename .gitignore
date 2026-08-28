@@ -24,6 +24,7 @@ wheels/
 venv/
 ENV/
 env/
+.venv/
 
 # IDE
 .vscode/
@@ -36,15 +37,22 @@ env/
 .ipynb_checkpoints/
 *.ipynb
 
-# Models and data
+# Models
 *.pt
 *.pth
 *.model
 *.pkl
-*.csv
-*.jpg
-*.png
-*.jpeg
+
+# Uploaded images
+uploads/
+
+# React / Node
+frontend/node_modules/
+frontend/dist/
+
+# Environment variables
+.env
+.env.*
 
 # OS
 .DS_Store

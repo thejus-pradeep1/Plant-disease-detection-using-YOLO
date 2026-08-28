@@ -1,0 +1,31 @@
+Disease,Medicine,Dosage,Temperature,Humidity,Soil_pH
+Apple Scab Leaf,Captan,2.5,25,70,6.5
+Apple leaf,No treatment needed / Monitor,2.5,25,70,6.5
+Apple rust leaf,Propiconazole,2.5,25,70,6.5
+Bell_pepper leaf spot,Chlorothalonil,2.5,25,70,6.5
+Bell_pepper leaf,No treatment needed / Monitor,2.5,25,70,6.5
+Blueberry leaf,No treatment needed / Monitor,2.5,25,70,6.5
+Cherry leaf,No treatment needed / Monitor,2.5,25,70,6.5
+Corn Gray leaf spot,Chlorothalonil,2.5,25,70,6.5
+Corn leaf blight,Mancozeb,2.5,25,70,6.5
+Corn rust leaf,Propiconazole,2.5,25,70,6.5
+Peach leaf,No treatment needed / Monitor,2.5,25,70,6.5
+Potato leaf early blight,Mancozeb,2.5,25,70,6.5
+Potato leaf late blight,Mancozeb,2.5,25,70,6.5
+Potato leaf,No treatment needed / Monitor,2.5,25,70,6.5
+Raspberry leaf,No treatment needed / Monitor,2.5,25,70,6.5
+Soyabean leaf,No treatment needed / Monitor,2.5,25,70,6.5
+Soybean leaf,No treatment needed / Monitor,2.5,25,70,6.5
+Squash Powdery mildew leaf,Sulfur Fungicide,2.5,25,70,6.5
+Strawberry leaf,No treatment needed / Monitor,2.5,25,70,6.5
+Tomato Early blight leaf,Mancozeb,2.5,25,70,6.5
+Tomato Septoria leaf spot,Chlorothalonil,2.5,25,70,6.5
+Tomato leaf bacterial spot,Chlorothalonil,2.5,25,70,6.5
+Tomato leaf late blight,Mancozeb,2.5,25,70,6.5
+Tomato leaf mosaic virus,Remove infected plants,2.5,25,70,6.5
+Tomato leaf yellow virus,Imidacloprid,2.5,25,70,6.5
+Tomato leaf,No treatment needed / Monitor,2.5,25,70,6.5
+Tomato mold leaf,Copper Oxychloride,2.5,25,70,6.5
+Tomato two spotted spider mites leaf,Chlorothalonil,2.5,25,70,6.5
+grape leaf black rot,Myclobutanil,2.5,25,70,6.5
+grape leaf,No treatment needed / Monitor,2.5,25,70,6.5
